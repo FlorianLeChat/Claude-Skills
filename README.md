@@ -1,93 +1,47 @@
-# Claude Skills
+# 🤖 Claude Skills
 
+## In French
 
+> [!IMPORTANT]
+> Le code du projet est aussi hébergé sur mon instance GitLab personnalisée, accessible à [cette adresse](https://git.florian-dev.fr/floriantrayon/Claude-Skills). Le dépôt GitHub est un miroir du dépôt GitLab, **mis à jour automatiquement**.
+>
+> **Les contributions publiques restent sur GitHub et sont les bienvenues** ; les pull requests validées y seront ensuite transférées manuellement sur GitLab pour être intégrées. 🙂
 
-## Getting started
+### Introduction
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Ce dépôt rassemble une collection de [skills](https://docs.claude.com/en/docs/claude-code/skills) utilitaires pour [Claude Code](https://www.claude.com/product/claude-code), pensés pour mes projets personnels. Chaque skill est un dossier contenant un fichier `SKILL.md` et, au besoin, des fichiers de référence chargés à la demande. 😏
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+L'objectif est simple : écrire une seule fois les règles communes à tous mes dépôts plutôt que de les recopier dans chaque `CLAUDE.md`. Ces derniers ne gardent alors que ce qui est propre à leur projet et s'appuient sur les skills d'ici pour le reste. ✨
 
-## Add your files
+### Skills disponibles
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+- `coding-conventions` : conventions de code transverses à tous les projets et à tous les langages (méthode de travail, commits, typographie, commentaires, style), avec des références détaillées pour TypeScript, Svelte et SvelteKit (`references/typescript-svelte.md`) et pour PHP et Symfony (`references/php-symfony.md`).
 
-```
-cd existing_repo
-git remote add origin https://git.florian-dev.fr/floriantrayon/claude-skills.git
-git branch -M master
-git push -uf origin master
-```
+### Installation
 
-## Integrate with your tools
+- Cloner le dépôt ;
+- Rendre chaque skill visible par Claude Code en créant une jonction (Windows) ou un lien symbolique (Linux, macOS) dans `~/.claude/skills/` vers son dossier, par exemple `New-Item -ItemType Junction -Path "$HOME\.claude\skills\coding-conventions" -Target "<dépôt>\coding-conventions"` ;
+- Faire référence au skill depuis le `CLAUDE.md` d'un projet pour que Claude le charge avant de travailler.
 
-* [Set up project integrations](https://git.florian-dev.fr/floriantrayon/claude-skills/-/settings/integrations)
+## In English
 
-## Collaborate with your team
+> [!IMPORTANT]
+> The project's code is also hosted on my custom GitLab instance, available at [this address](https://git.florian-dev.fr/floriantrayon/Claude-Skills). The GitHub repository is a mirror of the GitLab repository, **automatically kept up to date**.
+>
+> **Public contributions remain on GitHub and are welcome**; validated pull requests will then be manually transferred to GitLab to be integrated. 🙂
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+### Introduction
 
-## Test and Deploy
+This repository gathers a collection of utility [skills](https://docs.claude.com/en/docs/claude-code/skills) for [Claude Code](https://www.claude.com/product/claude-code), designed for my personal projects. Each skill is a folder holding a `SKILL.md` file and, when needed, reference files loaded on demand. 😏
 
-Use the built-in continuous integration in GitLab.
+The goal is simple: write the rules shared by all my repositories once rather than copying them into every `CLAUDE.md`. Those files then keep only what is specific to their project and rely on the skills from here for the rest. ✨
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+### Available skills
 
-***
+- `coding-conventions`: coding conventions shared by every project and every language (working method, commits, typography, comments, style), with detailed references for TypeScript, Svelte and SvelteKit (`references/typescript-svelte.md`) and for PHP and Symfony (`references/php-symfony.md`).
 
-# Editing this README
+### Setup
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
-
-## Suggestions for a good README
-
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
-
-## Name
-Choose a self-explaining name for your project.
-
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
-
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
-
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
-
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
-
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
-
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
-
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
-
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
-
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
-
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
-
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
-
-## License
-For open source projects, say how it is licensed.
-
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+- Clone the repository ;
+- Make each skill visible to Claude Code by creating a junction (Windows) or a symbolic link (Linux, macOS) in `~/.claude/skills/` pointing to its folder, for example `New-Item -ItemType Junction -Path "$HOME\.claude\skills\coding-conventions" -Target "<repository>\coding-conventions"` ;
+- Reference the skill from a project's `CLAUDE.md` so Claude loads it before working.
