@@ -16,6 +16,7 @@ L'objectif est simple : écrire une seule fois les règles communes à tous mes 
 ### Skills disponibles
 
 - `coding-conventions` : conventions de code transverses à tous les projets et à tous les langages (méthode de travail, commits, typographie, commentaires, style), avec des références détaillées pour TypeScript, Svelte et SvelteKit (`references/typescript-svelte.md`) et pour PHP et Symfony (`references/php-symfony.md`).
+- `branding-generation` : logo SVG carré d'un dépôt dans un style maison (tuile arrondie, motif géométrique central), décliné en variantes claire et sombre à partir de l'identité visuelle du dépôt, avec les logos de référence dans `references/examples.md`.
 
 ### Installation
 
@@ -39,6 +40,7 @@ The goal is simple: write the rules shared by all my repositories once rather th
 ### Available skills
 
 - `coding-conventions`: coding conventions shared by every project and every language (working method, commits, typography, comments, style), with detailed references for TypeScript, Svelte and SvelteKit (`references/typescript-svelte.md`) and for PHP and Symfony (`references/php-symfony.md`).
+- `branding-generation`: square SVG logo of a repository in a house style (rounded tile, central geometric motif), in a light and a dark variant derived from the repository's visual identity, with the reference logos in `references/examples.md`.
 
 ### Setup
 
