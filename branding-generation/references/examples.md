@@ -1,103 +1,121 @@
 # Reference logos
 
-The logos that define the family: a sunflower and a portfolio in their dark variant, and a computer in both variants. They show how far apart subjects can be while staying recognisably related: same canvas, same tile, same reliance on a few repeated primitives. Use them to calibrate proportions and density, not as templates to fill in.
+The logos that define the family. They show how far apart subjects can be while staying recognisably related: same canvas, same three-pass sticker construction, same two-tone shading. Use them to calibrate proportions, outline weights and density, not as templates to fill in.
 
-## Sunflowers
+## Magic Answers
 
-Radial construction: twelve copies of one ellipse rotated in steps of 30 degrees around the centre, alternating two yellows for depth, then a brown heart and a scatter of small seeds in a muted gold. The seeds follow a loose spiral, which is what makes the heart read as a sunflower rather than a plain disc.
-
-```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="7" fill="#2a1a05"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffc400" transform="rotate(0 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffa000" transform="rotate(30 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffc400" transform="rotate(60 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffa000" transform="rotate(90 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffc400" transform="rotate(120 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffa000" transform="rotate(150 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffc400" transform="rotate(180 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffa000" transform="rotate(210 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffc400" transform="rotate(240 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffa000" transform="rotate(270 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffc400" transform="rotate(300 16 16)"/>
-  <ellipse cx="16" cy="7.2" rx="2.6" ry="5" fill="#ffa000" transform="rotate(330 16 16)"/>
-  <circle cx="16" cy="16" r="5.4" fill="#4a2c0a"/>
-  <circle cx="15.30" cy="16.64" r="0.45" fill="#c98a1a"/>
-  <circle cx="16.12" cy="14.66" r="0.45" fill="#c98a1a"/>
-  <circle cx="17.00" cy="17.31" r="0.45" fill="#c98a1a"/>
-  <circle cx="14.13" cy="15.67" r="0.45" fill="#c98a1a"/>
-  <circle cx="17.79" cy="14.86" r="0.45" fill="#c98a1a"/>
-  <circle cx="15.40" cy="18.25" r="0.45" fill="#c98a1a"/>
-  <circle cx="14.84" cy="13.77" r="0.45" fill="#c98a1a"/>
-  <circle cx="18.52" cy="16.92" r="0.45" fill="#c98a1a"/>
-  <circle cx="13.37" cy="17.09" r="0.45" fill="#c98a1a"/>
-  <circle cx="17.27" cy="13.28" r="0.45" fill="#c98a1a"/>
-  <circle cx="16.94" cy="19.01" r="0.45" fill="#c98a1a"/>
-  <circle cx="13.15" cy="14.35" r="0.45" fill="#c98a1a"/>
-  <circle cx="19.35" cy="15.26" r="0.45" fill="#c98a1a"/>
-  <circle cx="13.96" cy="18.91" r="0.45" fill="#c98a1a"/>
-  <circle cx="15.53" cy="12.35" r="0.45" fill="#c98a1a"/>
-  <circle cx="18.91" cy="18.45" r="0.45" fill="#c98a1a"/>
-  <circle cx="12.09" cy="16.16" r="0.45" fill="#c98a1a"/>
-  <circle cx="18.86" cy="13.16" r="0.45" fill="#c98a1a"/>
-  <circle cx="15.81" cy="20.14" r="0.45" fill="#c98a1a"/>
-  <circle cx="13.28" cy="12.74" r="0.45" fill="#c98a1a"/>
-  <circle cx="20.31" cy="16.58" r="0.45" fill="#c98a1a"/>
-</svg>
-```
-
-## Portfolio
-
-Layered construction: three rounded squares of the same size, offset diagonally by 2.5 units, from the deepest blue at the back to the brightest cyan at the front, which reads as a stack of pictures. The front card carries a mountain and a sun cut out in the tile colour, the usual shorthand for "image".
-
-```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="7" fill="#0b1a2e"/>
-  <rect x="11" y="6" width="15" height="15" rx="2.5" fill="#1f5f99"/>
-  <rect x="8.5" y="8.5" width="15" height="15" rx="2.5" fill="#2f8fd8"/>
-  <rect x="6" y="11" width="15" height="15" rx="2.5" fill="#00c8ff"/>
-  <path d="M9 23 L13 18 L15.5 21 L17 19.5 L19 23 Z" fill="#0b1a2e"/>
-  <circle cx="16.5" cy="15" r="1.4" fill="#0b1a2e"/>
-</svg>
-```
-
-## Computer
-
-Object construction: a rounded screen, a short neck and a pill-shaped base, with the screen's inside cut out in the tile colour and a terminal prompt `>_` drawn on it in a light red accent. The neck is one step deeper than the screen, so the stand reads as sitting behind it. This one comes with both variants: compare them to see how the light variant shifts every step deeper rather than inverting the palette.
+The model of the style: a crystal ball (a deep violet disc with a lighter, offset disc for the lit side) on a two-tone wooden base, with sparkles in three accent colours. The sparkles are parts, so they get the sticker border; the one inside the ball is a detail, printed on it. Here sparkles mean magic, which is why this logo is the only one to carry them.
 
 Dark:
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="7" fill="#2a080b"/>
-  <rect x="14" y="20" width="4" height="4.5" fill="#9e1b22"/>
-  <rect x="10" y="23.5" width="12" height="2.5" rx="1.25" fill="#e53935"/>
-  <rect x="6" y="6.5" width="20" height="14.5" rx="2.5" fill="#e53935"/>
-  <rect x="8" y="8.5" width="16" height="10.5" rx="1.2" fill="#2a080b"/>
-  <path d="M10.5 11.2 L14.6 13.75 L10.5 16.3 L10.5 14.8 L12.5 13.75 L10.5 12.7 Z" fill="#ff8a80"/>
-  <rect x="15.4" y="15.1" width="4.6" height="1.2" rx="0.4" fill="#ff8a80"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#1e0b55"/>
+  <g stroke="#ffffff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff">
+    <rect x="34" y="90" width="60" height="18" rx="9"/>
+    <circle cx="64" cy="54" r="38"/>
+    <path d="M28 60 Q30.88 73.12 44 76 Q30.88 78.88 28 92 Q25.12 78.88 12 76 Q25.12 73.12 28 60 Z"/>
+    <path d="M30 19 Q31.62 26.38 39 28 Q31.62 29.62 30 37 Q28.38 29.62 21 28 Q28.38 26.38 30 19 Z"/>
+  </g>
+  <g stroke="#1e0b55" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <rect x="34" y="90" width="60" height="18" rx="9" fill="#7a4a24"/>
+    <circle cx="64" cy="54" r="38" fill="#4f1ef0"/>
+    <path d="M28 60 Q30.88 73.12 44 76 Q30.88 78.88 28 92 Q25.12 78.88 12 76 Q25.12 73.12 28 60 Z" fill="#ffd43b"/>
+    <path d="M30 19 Q31.62 26.38 39 28 Q31.62 29.62 30 37 Q28.38 29.62 21 28 Q28.38 26.38 30 19 Z" fill="#ff4d5e"/>
+  </g>
+  <g>
+    <rect x="34" y="90" width="60" height="10" rx="5" fill="#c07a3c"/>
+    <circle cx="70" cy="48" r="30" fill="#7350f5"/>
+    <path d="M86 29 Q87.62 36.38 95 38 Q87.62 39.62 86 47 Q84.38 39.62 77 38 Q84.38 36.38 86 29 Z" fill="#74c0fc"/>
+  </g>
 </svg>
 ```
 
-Light:
+The light variant only swaps the background rect for a gradient:
 
 ```svg
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
-  <rect width="32" height="32" rx="7" fill="#ffffff"/>
-  <rect x="14" y="20" width="4" height="4.5" fill="#7f0f16"/>
-  <rect x="10" y="23.5" width="12" height="2.5" rx="1.25" fill="#c62828"/>
-  <rect x="6" y="6.5" width="20" height="14.5" rx="2.5" fill="#c62828"/>
-  <rect x="8" y="8.5" width="16" height="10.5" rx="1.2" fill="#ffffff"/>
-  <path d="M10.5 11.2 L14.6 13.75 L10.5 16.3 L10.5 14.8 L12.5 13.75 L10.5 12.7 Z" fill="#e53935"/>
-  <rect x="15.4" y="15.1" width="4.6" height="1.2" rx="0.4" fill="#e53935"/>
+<defs><linearGradient id="bg" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#ff8fab"/><stop offset="1" stop-color="#ffa98f"/></linearGradient></defs>
+<rect width="128" height="128" fill="url(#bg)"/>
+```
+
+## Claude Skills
+
+An object built from several parts: tools behind a box, a ring handle (an `evenodd` path), a lid over the body. Later parts are outlined over earlier ones, so the lid reads in front of the box and the box in front of the tools. The details add a deeper band at the base, a highlight stripe on the lid and a latch.
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#2a120a"/>
+  <g stroke="#ffffff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff">
+    <rect x="29" y="38" width="5" height="16"/>
+    <rect x="24" y="12" width="15" height="30" rx="6"/>
+    <rect x="86" y="26" width="10" height="28" rx="4"/>
+    <circle cx="91" cy="22" r="11"/>
+    <path d="M59 26 L69 26 A13 13 0 0 1 69 52 L59 52 A13 13 0 0 1 59 26 Z M59 33 L69 33 A6 6 0 0 1 69 45 L59 45 A6 6 0 0 1 59 33 Z" fill-rule="evenodd"/>
+    <rect x="18" y="52" width="92" height="56" rx="10"/>
+    <rect x="14" y="44" width="100" height="20" rx="8"/>
+  </g>
+  <g stroke="#2a120a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <rect x="29" y="38" width="5" height="16" fill="#adb5bd"/>
+    <rect x="24" y="12" width="15" height="30" rx="6" fill="#4dabf7"/>
+    <rect x="86" y="26" width="10" height="28" rx="4" fill="#adb5bd"/>
+    <circle cx="91" cy="22" r="11" fill="#adb5bd"/>
+    <path d="M59 26 L69 26 A13 13 0 0 1 69 52 L59 52 A13 13 0 0 1 59 26 Z M59 33 L69 33 A6 6 0 0 1 69 45 L59 45 A6 6 0 0 1 59 33 Z" fill-rule="evenodd" fill="#c2603a"/>
+    <rect x="18" y="52" width="92" height="56" rx="10" fill="#f4a27e"/>
+    <rect x="14" y="44" width="100" height="20" rx="8" fill="#e8875f"/>
+  </g>
+  <g>
+    <rect x="28" y="16" width="3" height="22" rx="1.5" fill="#a5d8ff"/>
+    <rect x="33" y="16" width="3" height="22" rx="1.5" fill="#1c7ed6"/>
+    <rect x="87" y="7" width="8" height="13" rx="2" fill="#2a120a"/>
+    <path d="M18 92 L110 92 L110 98 Q110 108 100 108 L28 108 Q18 108 18 98 Z" fill="#e8875f"/>
+    <rect x="22" y="48" width="44" height="4" rx="2" fill="#ffc4a8"/>
+    <rect x="54" y="58" width="20" height="14" rx="4" fill="#ffd43b"/>
+    <rect x="60" y="63" width="8" height="4" rx="2" fill="#2a120a"/>
+  </g>
 </svg>
 ```
 
-On a white page the light variant's tile merges with the background and only the motif shows; that is expected, and the reason the dark variant exists for light-on-dark contexts.
+## Claire Connection
+
+Radial repetition: eight rays in alternating lengths and tones, kept apart from each other and from the core so the white border does not fuse them. The core is shaded in three steps, from a deep rim to a lit highlight.
+
+```svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" fill="#1a0f06"/>
+  <g stroke="#ffffff" stroke-width="13" stroke-linejoin="round" stroke-linecap="round" fill="#ffffff">
+    <rect x="59" y="11" width="10" height="20" rx="5" transform="rotate(0 64 64)"/>
+    <rect x="59" y="19" width="10" height="12" rx="5" transform="rotate(45 64 64)"/>
+    <rect x="59" y="11" width="10" height="20" rx="5" transform="rotate(90 64 64)"/>
+    <rect x="59" y="19" width="10" height="12" rx="5" transform="rotate(135 64 64)"/>
+    <rect x="59" y="11" width="10" height="20" rx="5" transform="rotate(180 64 64)"/>
+    <rect x="59" y="19" width="10" height="12" rx="5" transform="rotate(225 64 64)"/>
+    <rect x="59" y="11" width="10" height="20" rx="5" transform="rotate(270 64 64)"/>
+    <rect x="59" y="19" width="10" height="12" rx="5" transform="rotate(315 64 64)"/>
+    <circle cx="64" cy="64" r="28"/>
+  </g>
+  <g stroke="#1a0f06" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke">
+    <rect x="59" y="11" width="10" height="20" rx="5" fill="#ffb347" transform="rotate(0 64 64)"/>
+    <rect x="59" y="19" width="10" height="12" rx="5" fill="#ff922b" transform="rotate(45 64 64)"/>
+    <rect x="59" y="11" width="10" height="20" rx="5" fill="#ffb347" transform="rotate(90 64 64)"/>
+    <rect x="59" y="19" width="10" height="12" rx="5" fill="#ff922b" transform="rotate(135 64 64)"/>
+    <rect x="59" y="11" width="10" height="20" rx="5" fill="#ffb347" transform="rotate(180 64 64)"/>
+    <rect x="59" y="19" width="10" height="12" rx="5" fill="#ff922b" transform="rotate(225 64 64)"/>
+    <rect x="59" y="11" width="10" height="20" rx="5" fill="#ffb347" transform="rotate(270 64 64)"/>
+    <rect x="59" y="19" width="10" height="12" rx="5" fill="#ff922b" transform="rotate(315 64 64)"/>
+    <circle cx="64" cy="64" r="28" fill="#ffb347"/>
+  </g>
+  <g>
+    <circle cx="64" cy="64" r="28" fill="#ff922b"/>
+    <circle cx="67.5" cy="60.5" r="23" fill="#ffb347"/>
+    <circle cx="70" cy="58" r="14" fill="#ffd58a"/>
+    <circle cx="74" cy="52" r="4.5" fill="#fff8e6"/>
+  </g>
+</svg>
+```
 
 ## What they share
 
-- The tile, its radius, and a motif that fills about two thirds of it.
-- A motif in three steps of one hue at most, plus a muted accent where the subject needs one (the seeds).
-- Details cut out in the tile colour instead of drawn with a new one.
-- A construction a reader can follow in the source: one primitive, repeated or layered.
+- The motif fills about three quarters of the canvas, sticker border included.
+- A white border of 13 units and an ink outline of 6 units, the ink being the dark background colour.
+- Two or three steps of one dominant hue, plus small accents where the subject needs them.
+- A construction a reader can follow in the source: parts back to front, then details.

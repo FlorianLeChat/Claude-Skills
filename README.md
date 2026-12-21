@@ -1,4 +1,4 @@
-# 🤖 Claude Skills
+# 🧰 Claude Skills
 
 ## In French
 
@@ -16,7 +16,7 @@ L'objectif est simple : écrire une seule fois les règles communes à tous mes 
 ### Skills disponibles
 
 - `coding-conventions` : conventions de code transverses à tous les projets et à tous les langages (méthode de travail, commits, typographie, commentaires, style), avec des références détaillées pour TypeScript, Svelte et SvelteKit (`references/typescript-svelte.md`) et pour PHP et Symfony (`references/php-symfony.md`).
-- `branding-generation` : logo SVG carré d'un dépôt dans un style maison (tuile arrondie, motif géométrique central), décliné en variantes claire et sombre à partir de l'identité visuelle du dépôt, avec les logos de référence dans `references/examples.md`.
+- `branding-generation` : logo d'un dépôt dans un style maison d'autocollant (motif tiré de ce que fait le projet, liseré blanc et contour encré), en variantes claire et sombre au format SVG et WebP, avec les favicons et l'emoji du README qui en découlent ; logos de référence dans `references/examples.md` et recettes de rendu dans `references/construction.md`.
 
 ### Installation
 
@@ -40,7 +40,7 @@ The goal is simple: write the rules shared by all my repositories once rather th
 ### Available skills
 
 - `coding-conventions`: coding conventions shared by every project and every language (working method, commits, typography, comments, style), with detailed references for TypeScript, Svelte and SvelteKit (`references/typescript-svelte.md`) and for PHP and Symfony (`references/php-symfony.md`).
-- `branding-generation`: square SVG logo of a repository in a house style (rounded tile, central geometric motif), in a light and a dark variant derived from the repository's visual identity, with the reference logos in `references/examples.md`.
+- `branding-generation`: logo of a repository in a sticker house style (a motif drawn from what the project does, a white die-cut border and an ink outline), in light and dark SVG and WebP variants, with the favicons and README emoji that follow from it; reference logos in `references/examples.md` and rendering recipes in `references/construction.md`.
 
 ### Setup
 

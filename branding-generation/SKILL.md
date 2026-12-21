@@ -1,57 +1,63 @@
 ---
 name: branding-generation
-description: Design the square SVG logo of a Git repository in a fixed house style (a rounded tile with one central geometric motif, such as a flower, a stack of cards or any icon the user picks), delivered as a light and a dark variant whose colours come from the repository's own branding. Use when the user asks for a logo, an icon, a favicon, an avatar or a branding mark for a repository or project.
+description: Design the logo of a Git repository in a fixed sticker house style (a die-cut motif with a white border and a dark ink outline, drawn from what the project does), delivered as light and dark SVG and WebP variants, with the favicons and README emoji that follow from it. Use when the user asks for a logo, an icon, a favicon, an avatar or a branding mark for a repository or project.
 ---
 
 # Repository logo
 
-Every repository gets a small logo in the same family, so that a list of projects (a GitHub profile, a GitLab group, a browser tab) reads as one set while each project keeps its own colour and subject. The family is defined by its construction, not by a template: two logos of the family share their proportions and their way of building a shape, never their content.
+Every repository gets a logo in the same family, so that a list of projects (a GitHub profile, a GitLab group, a browser tab) reads as one set while each project keeps its own subject and colour. The family is defined by its construction, not by a template: two logos share their canvas, their sticker outline and their way of shading, never their content.
 
-Nothing below is a fixed recipe. The numbers describe the reference logos in [references/examples.md](references/examples.md), so a new logo can sit next to them without looking foreign. When the subject or the brand calls for something else, follow the purpose of the style rather than its figures, and say what you changed and why.
+Nothing below is a fixed recipe. The numbers describe the reference logos in [references/examples.md](references/examples.md), so a new logo can sit next to them without looking foreign. When the subject calls for something else, follow the purpose of the style rather than its figures, and say what you changed and why.
 
 ## The style
 
 What makes a logo belong to the family:
 
-- **A square canvas** of `viewBox="0 0 32 32"`, the size of a favicon. Designing at the size where it will be seen most keeps the motif bold: a shape that only reads at 512 px is the wrong shape.
-- **A rounded tile** filling the canvas (`rect` of 32 by 32, corner radius around 7). It carries the background colour and gives every logo the same silhouette whatever its subject.
-- **One central motif**, built from a handful of plain primitives (`circle`, `ellipse`, `rect` with rounded corners, short `path` of straight segments) rather than drawn freehand. Repetition, rotation and layering of a single primitive do most of the work: twelve rotated ellipses make the sunflower's petals, three offset rounded squares make the portfolio's stack. The motif keeps a margin of roughly 4 to 6 units from the tile's edge so the corner radius never clips it.
-- **An icon source when needed**: for a subject that is hard to draw from scratch, start from an icon of [Lucide](https://lucide.dev/icons/), whose shapes are simple and consistent. Its icons are outlines on a 24 by 24 grid with a stroke of 2, so treat one as a silhouette to rebuild: scale it into the motif area of the 32 by 32 canvas and redraw it with filled primitives in the house style rather than pasting its strokes. Lucide is under the ISC licence, which allows this reuse.
-- **A narrow palette**: one hue family for the motif (two or three steps of it to give depth, such as alternating petals or stacked layers from deep to bright), a background that contrasts strongly with it, and at most one accent. Cut-outs (a mountain, a sun, a seed) are painted in the background colour, so they read as holes without masks or clip paths.
-- **Flat colour only**: no gradient, filter, shadow, text or stroke-heavy outline. They blur or disappear at 16 px, and flat fills keep the file small and easy to edit by hand.
-- **Hand-readable SVG**: one element per line, two-decimal coordinates at most, `transform="rotate(angle 16 16)"` for radial repetition. Someone should be able to retune a colour or a petal count by reading the file.
+- **A square canvas** of `viewBox="0 0 128 128"`, filled edge to edge by the background. The motif keeps about 10 units of margin once its sticker border is counted, so nothing touches the edge or the rounded corners the favicons add.
+- **A sticker motif**: the subject is built from a few silhouettes (the _parts_), each painted with a dark **ink** outline, and the union of all parts sits on a white die-cut border. The construction is three passes over the same parts; [references/construction.md](references/construction.md) gives the skeleton.
+- **Details on top, without outline**: shading, cut-outs, screens, text lines, highlights are drawn after the parts and carry no stroke, so they read as printed on the sticker.
+- **Volume in two tones**: each part gets a lighter step on its lit side (top or top-right) and a deeper step at its base, like the crystal ball and its highlight. One crescent or band per part is enough.
+- **A cheerful palette per project**: one dominant hue taken from the project's own branding, a deeper and a lighter step of it, and small accents where the subject needs them (a red tie, a gold rim, a green LED). The dominant hue stays distinct from the other logos of the family, so two projects never read as one.
+- **Meaningful elements only**: every element names something the project is or does. Sparkles belong to Magic Answers, where they mean magic; elsewhere the subject carries the whole logo.
+- **Shapes, not text**: numbers and letters are drawn as paths, since an SVG `<text>` depends on the fonts of the machine that renders it.
+- **Hand-readable SVG**: one element per line, rounded coordinates, `transform="rotate(angle cx cy)"` for repetition, so a colour or a ray count can be retuned by reading the file.
 
 ## Light and dark variants
 
-Each logo comes in two variants that share the same motif and geometry and differ only in colour:
+Both variants share the motif, its colours and its ink; only the background changes:
 
-- **Dark**: a deep, low-saturation tint of the brand hue as the tile (the references use `#2a1a05` for a yellow brand, `#0b1a2e` for a cyan one and `#2a080b` for a red one), with the motif in the bright brand colours.
-- **Light**: a white or near-white tile, with the motif shifted to deeper steps of the same hues so it keeps its contrast on white (the computer reference shows both variants side by side). A bright yellow that glows on brown can vanish on white: retune the steps, do not simply invert.
+- **Dark**: a flat, very deep tint of the dominant hue, which is also the ink colour (`#1e0b55` for Magic Answers, `#1a0f06` for an amber sun).
+- **Light**: a diagonal gradient between two pastel stops that echo the palette (`#ff8fab` to `#ffa98f` for Magic Answers).
 
-Check each variant at 16 px and 32 px against both a white and a dark page: the tile's edge, the motif's outline and every cut-out should stay distinct. Contrast between the motif and the tile matters more than fidelity to the exact brand colour.
+The white border carries the contrast on both, so the motif needs no retuning between them.
 
 ## Working method
 
-### 1. Study the repository's branding
+### 1. Read the project
 
-Before proposing anything, look for what the project already says about itself, and note where each colour comes from:
+Pick the subject from what the project does, read in its README and its interface, rather than from the emoji of its title: the emoji follows the logo, never the other way round. Note the brand colours (CSS custom properties, Tailwind or theme config, `theme_color` of the manifest, an existing logo) and where each comes from. A project named after a creature (Raven) gets that creature as a mascot with an attitude that matches its tone; ask which view (profile or facing) when the user has not said.
 
-- an existing logo, favicon, icon or social preview (`static/`, `public/`, `assets/`, `.github/`, `docs/`);
-- the visual system: `docs/DESIGN.md`, CSS custom properties, Tailwind or theme config, design tokens, `theme_color` in a web manifest;
-- the README: its title, its emoji, its badges, the tone of its introduction;
-- the project's name and purpose, which often suggest a subject (a sunflower for a garden app, a stack of frames for a portfolio).
+### 2. Propose subjects
 
-When the repository has no branding at all, say so and derive a palette from its subject instead of picking an arbitrary colour.
+Offer one subject per project with a sentence on why it fits, and a palette checked against the rest of the family. Prefer generic symbols: a subject that recalls a third-party mark (a red rounded rectangle with a white play triangle) is recoloured or reshaped until it no longer does. Ask rather than guess when the subject or the leading colour is open.
 
-### 2. Propose directions
+### 3. Draw and check
 
-Offer the user two to four directions, each one a subject plus a palette, with a sentence on why it fits this repository. Let the user choose the subject when they already have one in mind; otherwise suggest subjects that the project's name or purpose makes obvious. Show a quick preview of each direction when the environment can render SVG, since a palette is judged by eye, not by hex codes.
+Generate the variants with a script rather than by hand, then render a preview board of every logo at 24, 48 and 128 px in both variants, and look at it. Done means every item of this list holds on the board:
 
-Ask rather than guess when the choice changes the result: the subject, which brand colour leads, whether an existing logo should be reinterpreted or replaced.
+- the silhouette reads at 24 px;
+- overlapping parts of one colour stay apart (an ink stroke or a different step separates them);
+- interlocked shapes cross (each chain link passes over the other once);
+- no part is hidden by another for nothing (a shield covering the guards turns swords into spears);
+- nothing touches the canvas edge.
 
-### 3. Draw and deliver
+### 4. Deliver the set
 
-- Write both variants as standalone SVG files. Name and place them after the repository's own conventions (an existing `static/`, `public/` or `assets/` folder); when none exists, ask where they belong.
-- Reread each file: every shape inside the canvas, no element hidden behind another for nothing, coordinates rounded, the two variants identical except for their `fill` values.
-- Do not copy the `<metadata>` block of the references: it is a content credential signed for those files and is meaningless, even misleading, on a new one.
-- Wiring the logo into the project (favicon links, README header, manifest) is a separate step: propose it, do not do it unasked.
+The logo is finished when the whole set exists, each file named after the repository's conventions (`.gitlab/images/` for the logos, the existing favicon folder for the rest):
+
+- `logo-dark.svg` and `logo-light.svg`, plus a 512 px lossless `.webp` of each;
+- `logo.webp`: 512 px, the dark variant clipped to a rounded tile (`rx` 28);
+- the favicons under their **existing file names**, so no layout, template or manifest changes: rounded dark `.webp` at every size the project already ships, a `favicon.svg` that switches its background with `prefers-color-scheme`, an `.ico` where the site serves one;
+- the README title emoji, and every listing that names the project with an emoji (a project command of a homepage, for instance), changed to the emoji closest to the new logo.
+
+[references/construction.md](references/construction.md) has the rendering recipes. Commits come only when the user asks for them.
