@@ -7,7 +7,10 @@ description: Cross-project coding conventions shared by every repository and eve
 
 The common ground of every project. A project's `CLAUDE.md` **wins** over this skill on any conflict (language of comments and commits, tools, exceptions). The repository's own configuration (`.editorconfig`, `eslint.config.mjs`, `.prettierrc`, `phpcs.xml`, `.php-cs-fixer.dist.php`, `phpstan.neon`) wins over both.
 
-Each rule states its purpose. When a rule does not fit a case, follow its purpose rather than its letter, and say so in the reply so the user can correct the call.
+Two kinds of rules live here:
+
+- **Firm**: commits and pushes, servers, security and sensitive data, warning suppressions, language and typography, whatever the repository's tools enforce, and any rule worded with "never". Follow them as written, and ask when one seems wrong for the case.
+- **Defaults**: everything else. They describe the result the user usually wants, not a procedure. Use your judgment on how to reach it, scale the effort to the size and risk of the change, and depart from a default when its purpose is better served another way. Mention a departure in the reply when it would surprise the user.
 
 Stack details, read according to the files touched:
 
@@ -16,16 +19,12 @@ Stack details, read according to the files touched:
 
 ## Working method
 
-- **Plan first**: any change spanning several files (feature, refactor) starts with a plan (steps, files, open decisions) approved by the user. A typo, a one-line fix or a copy change goes straight to the edit. If the approach changes midway, update the plan, not just the code.
+- **Think before a large change, ask only when it matters**: for a feature or a refactor, tell the user the approach in a few lines, then carry on. Wait for approval only when a decision is theirs: a choice between designs the request leaves open, a new dependency, or a change that is hard to undo (data format, public API, deletion). Report minor side effects in the reply instead of stopping for them.
 - **Never start a dev or preview server** (`npm run dev`, `npm run preview`, `preview_start`, `symfony serve`...): the user runs it. Ask first if a running server is genuinely needed. Opening an address the user gave is fine.
-- **Verify before calling it done**: run the project's checks (type check, lint, build, tests, spelling) and fix every error. Husky runs them anyway: `lint-staged` reformats staged files, commitlint rejects an off-convention message, `pre-push` runs the build.
-- **Reread the diff** and remove what it leaves behind:
-  - dead code: a helper nothing calls, an export used only inside its module (drop the keyword), an orphaned type, translation key, CSS class or token. Ask before deleting what looks like an unfinished feature kept on purpose;
-  - duplication: a literal repeated beside the constant or config that already holds it;
-  - comments that break the rules below;
-  - accessibility and performance regressions on anything touched;
-  - tests the change made redundant.
-- **Audit large changes** (feature, route, endpoint, dependency, external call, build, CI, Docker, `app.html`): a read-only security and performance audit, reported in the reply even when nothing is wrong, one finding per line with `file:line`, severity, suggested fix, and whether it is proven or suspected. Prove a finding through the real code path (test, build, request), never on a copy of the logic. Include `npm audit --omit=dev` and/or `composer audit`.
+- **Verify before calling it done**: run the project's checks that the change can affect (type check, lint, build, tests, spelling) and fix the errors it caused. Husky runs them anyway: `lint-staged` reformats staged files, commitlint rejects an off-convention message, `pre-push` runs the build.
+- **Keep slow checks short**: run independent checks at the same time, unless they write the same files or share a database, a port or a build folder. Save time by the order, never by skipping a check the change calls for.
+- **Reread the diff** as a reviewer would, and leave the code cleaner than a first draft: no dead code or orphaned key, type or token, no literal duplicating an existing constant, no redundant test, no accessibility or performance regression. Ask before deleting what looks like an unfinished feature kept on purpose.
+- **Audit large changes** (feature, route, endpoint, dependency, external call, build, CI, Docker, `app.html`) for security and performance, looking hardest where the change opens something up. Report the findings in the reply with their location, severity and suggested fix, and say which are proven and which are suspected; one line is enough when nothing is wrong. Prove a finding through the real code path (test, build, request), never on a copy of the logic. Run `npm audit --omit=dev` or `composer audit` when dependencies are involved.
 - **Do not widen the scope**: fix what the change introduced, report the rest. A fix found by an audit is a commit of its own.
 - **Fix warnings, do not silence them**: no `eslint-disable`, `svelte-ignore`, `@ts-ignore`, `@ts-expect-error`, `phpcs:disable`, `@SuppressWarnings`, and no rule switched off in a config to the same end. A warning describes the code or the markup, so the fix belongs there: a suppression hides the problem from the next reader and from the tools, and it outlives the reason it was added for. If the tool looks plainly wrong (a false positive, a rule that cannot fit this case), show the user the warning and the line and let them decide. A suppression that predates this rule is legacy, not a precedent.
 - **No test mode in `src/`**: no branch, flag or seed that exists only for the tests. Test doubles live in `tests/` and are wired by the test environment's configuration.
@@ -80,7 +79,7 @@ const countWords = ( value: string ): number =>
 - **Legacy**: some older files or configs still use tabs or other limits (`phpcs.xml` of an older project, for example). `.editorconfig` is the truth for new code; a legacy file is converted only when you modify it, and untouched files are never reformatted. Keep a legacy config working until it is aligned on purpose.
 - **Allman braces** (opening brace on its own line) in TypeScript, Svelte, SCSS and most PHP.
 - **Imports and `use` statements as a staircase**, so every author reaches the same order and a diff shows only real changes: ordered from the shortest statement to the longest, whatever the module they come from, type imports included. Equal lengths are sorted alphabetically, so the result never depends on the file's history. A multi-line statement counts as a whole and sinks to the bottom of its group. A side effect import (`import "../app.css";`) stays at the top of its group, since its position decides when it runs; a run of side effect imports whose order is load bearing (one stylesheet overriding the next) keeps the order it needs. A blank line starts a new staircase, to set groups apart (components apart from the rest, for example). The same rule applies to dependency lists in `composer.json` and `package.json`.
-- **Clarity over shortcuts**: extract a long expression or a complex condition into a named constant. A named boolean beats a clever condition. A regular expression lives in a named constant, never inline inside a call.
+- **Clarity over shortcuts**: extract a long expression or a complex condition into a named constant. A named boolean beats a clever condition, and a regular expression reads better behind a name than inline inside a call.
 
 ```ts
 const hasQuestion = question.trim() !== "";

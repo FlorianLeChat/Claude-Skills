@@ -55,7 +55,7 @@ npm run check-spell  # cSpell (catalogues, content); a new word goes in .cspell.
 
 ## Components
 
-- One responsibility per component, PascalCase filename. Split as soon as a section gains its own logic or the file grows past roughly 200 lines.
+- One responsibility per component, PascalCase filename. Split when a section gains its own logic; a file past roughly 200 lines is a hint to look, not a limit.
 - Route files (`+page.svelte`, `+layout.svelte`, `+page.ts`) stay thin: they load data and compose components.
 - A presentation detail shared by several components (icon, colour, list of options) belongs in `src/lib/config/`, not repeated in markup.
 
