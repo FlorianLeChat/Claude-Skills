@@ -69,7 +69,6 @@ export const PROJECTS = {
     ravenshortener: {
         url: "https://url.florian-dev.fr/",
         size: DESKTOP,
-        readme: "Raven-Url-Shortener/.gitlab/images/raven-url-shortener.png",
         thumbnail: true
     },
     onlineresume: {
